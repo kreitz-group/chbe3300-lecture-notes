@@ -34,6 +34,7 @@ body:
         - "8 — Reaction Mechanisms"
         - "9 — Reaction Rate Theories"
         - "10 — Heterogeneous Catalysis"
+        - "11 — Biocatalysis"
         - "Not sure / somewhere else"
     validations:
       required: true
