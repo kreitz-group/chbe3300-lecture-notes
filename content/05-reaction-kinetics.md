@@ -63,9 +63,22 @@ r = \frac{1}{V}\frac{\mathrm{d}\xi}{\mathrm{d}t} ,
 \qquad r\ [=]\ \mathrm{mol\,m^{-3}\,s^{-1}} .
 $$
 
-Note that $r$ is always positive, that the reaction rate is independent of any particular species
-participating in the reaction, and that the time derivative is essential, since the rate changes as
-a function of time.
+Note that the reaction rate is independent of any particular species participating in the
+reaction: the sign of $\nu_i$ in $\mathrm{d}\xi = \mathrm{d}n_i/\nu_i$ cancels the sign of
+$\mathrm{d}n_i$, so tracking a reactant or a product gives the same $r$. The sign of $r$ instead
+tells us the direction in which the reaction runs, relative to how it is written:
+
+- $r > 0$ — the reaction proceeds forward, from reactants to products;
+- $r = 0$ — the system is at equilibrium, and the composition no longer changes;
+- $r < 0$ — the reaction runs in reverse, which happens if we start with more product than the
+  equilibrium composition allows.
+
+For an irreversible reaction, or any reaction started from pure reactants, $r$ is therefore
+positive until equilibrium is reached. When a reverse reaction occurs, $r$ is the *net* rate: the
+forward rate $r\un{fwd}$ and the reverse rate $r\un{rev}$ are each always positive, and $r$ is
+their difference (Boudart's fifth rule, below). As equilibrium is approached, $r\un{rev}$ catches
+up with $r\un{fwd}$ and $r \to 0$ — both reactions still occur, but at equal rates. Finally, the
+time derivative is essential, since the rate changes as a function of time.
 
 :::{admonition} Discussion
 :class: seealso
@@ -1804,5 +1817,4 @@ reversible.**
   $c\un{B,eq}/c\un{A,eq} = k\un{fwd}/k\un{rev} = K$, [](#eq-k-from-kratios); for general mass action
   kinetics, $k\un{fwd}/k\un{rev} = K\un{c}$, [](#eq-kc-from-kratios). Kinetics and thermodynamics
   are linked through the rate-constant ratio.
- -->
 

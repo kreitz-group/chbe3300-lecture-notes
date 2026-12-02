@@ -18,13 +18,13 @@ After completing this chapter, you should be able to:
 
 - Explain why a kinetic experiment measures the extent of reaction, or a related observable, rather than the reaction rate itself.
 - State the rules a kinetic measurement must satisfy, and distinguish chemical from physical (*in situ* / *in operando*) measurement methods.
-- Apply the integral method and differential method
+- Apply the integral method and differential method.
 - Set up and solve a nonlinear regression problem to fit kinetic parameters from
   concentration-versus-time data.
 - Apply the excess-of-reactants method to decouple the reaction orders of two
   reactants.
 - Apply the method of initial rates to extract $n$ and $k$ when reverse reactions or product inhibition would otherwise distort the analysis.
-- Use the rank of the stoichiometric-coefficient matrix to identify a set of key species and key reactions, and reconstruct the changes in the non-key species
+- Use the rank of the stoichiometric-coefficient matrix to identify a set of key species and key reactions, and reconstruct the changes in the non-key species.
 :::
 
 Until now we have assumed that the reaction rate can be written as
@@ -56,8 +56,8 @@ Why are batch reactors so commonly used for kinetic studies?
 
 - They are cheap and easy to control.
 - Only a small quantity of material is needed.
-- They eliminate transport limitations — we want to see chemical kinetics, not mass-transfer
-  artifacts.
+- The contents are well mixed, so there are no concentration or temperature gradients inside the
+  reactor — what we measure is the chemical kinetics, not the effect of transport.
 - Their material balances are simple, which helps the analysis.
 
 The overall procedure to determine reaction kinetics is as follows:

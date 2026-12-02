@@ -16,7 +16,7 @@ label: ch-multiple-reactions
 After completing this chapter, you should be able to:
 
 - Solve the batch-reactor mass balances for two parallel first-order reactions and recognize that the product selectivity reduces to the ratio of rate constants.
-- Define and compute the conversion $X$, the selectivity $S$, and the yield $Y$
+- Define and compute the conversion $X$, the selectivity $S$, and the yield $Y$.
 - Apply the pseudo-steady-state approximation (PSSA) and the quasi-equilibrium approximation (QEA), recognize the timescale conditions under which each is valid, and use them to reduce an ODE system to closed-form rate expressions.
 <!--
 - Apply the PSSA to a radical chain mechanism (HBr synthesis) to derive an apparent rate law and identify the apparent rate constant and apparent activation energy.
